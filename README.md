@@ -6,7 +6,7 @@ BacStage studies 9,801 Algerian Baccalaureate (3AS) lessons on YouTube. It predi
 
 [![CI](https://github.com/Chamiln17/BacStage/actions/workflows/ci.yml/badge.svg)](https://github.com/Chamiln17/BacStage/actions/workflows/ci.yml)
 [![Docs](https://img.shields.io/badge/docs-site-indigo)](https://chamiln17.github.io/BacStage/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
 
 > **بالعربية:** BacStage يحلّل دروس البكالوريا الجزائرية على يوتيوب، ويتوقّع تفاعل الطلاب مع الدرس قبل نشره، ويقدّم للأستاذ توصيات عملية مبنية على بيانات قرابة عشرة آلاف فيديو.
@@ -89,4 +89,4 @@ Built by **Chamel Nadir Bouacha**, **Abdelkebir Achraf**, **Nibras Norelislam Bo
 
 ## License
 
-[MIT](LICENSE). The license covers the code. YouTube content and data belong to their owners and are not included.
+[MITNC-1.0](LICENSE). The license covers the code. YouTube content and data belong to their owners and are not included.
